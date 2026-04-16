@@ -2,6 +2,9 @@
 
 A comprehensive React + TypeScript project demonstrating advanced patterns, edge cases, and best practices for senior developers.
 
+<img width="1133" height="916" alt="image" src="https://github.com/user-attachments/assets/a491d1bd-953c-4f83-9bc8-85dd52848e4a" />
+
+
 ## 🎯 What You'll Learn
 
 This project contains **30+ components** and **2,000+ lines** of production-ready code demonstrating:
