@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ReactProps/ECommerse_react.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
